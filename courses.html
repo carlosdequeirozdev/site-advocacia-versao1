@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos | LEY ABC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+    <div class="page-transition"></div>
+    <div class="noise"></div>
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <nav class="nav-minimal">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo page-link" data-cursor="hover">LEY ABC.</a>
+            <div class="menu-toggle" data-cursor="hover">
+                <span class="menu-text">Menu</span>
+                <div class="burger-lines"><span></span><span></span></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Global -->
+    <div class="menu-overlay">
+        <div class="menu-media-bg">
+            <video autoplay loop muted playsinline id="vid-home" class="menu-video active"><source src="video/vecteezy_justice-and-law-concept-male-judge-in-a-courtroom-on-wooden_10927071.MOV" type="video/mp4"></video>
+            <video autoplay loop muted playsinline id="vid-suit" class="menu-video"><source src="video/vecteezy_the-business-guy-straightens-his-perfect-suit_35168736.mp4" type="video/mp4"></video>
+            <video autoplay loop muted playsinline id="vid-meeting" class="menu-video"><source src="video/vecteezy_business-and-lawyers-discussing-contract-papers-with-brass_21425396.MOV" type="video/mp4"></video>
+            <div class="menu-bg-overlay"></div>
+        </div>
+        <div class="menu-content">
+            <ul class="menu-links">
+                <li class="menu-item" data-video="vid-home"><a href="index.html" class="page-link"><span class="menu-num">01</span> Início</a></li>
+                <li class="menu-item" data-video="vid-meeting"><a href="about.html" class="page-link"><span class="menu-num">02</span> Sobre Nós</a></li>
+                <li class="menu-item" data-video="vid-suit"><a href="courses.html" class="page-link"><span class="menu-num">03</span> Cursos & Academy</a></li>
+                <li class="menu-item" data-video="vid-home"><a href="professors.html" class="page-link"><span class="menu-num">04</span> Corpo Docente</a></li>
+                <li class="menu-item" data-video="vid-meeting"><a href="partners.html" class="page-link"><span class="menu-num">05</span> Parceiros</a></li>
+                <li class="menu-item" data-video="vid-suit"><a href="blog.html" class="page-link"><span class="menu-num">06</span> Publicações</a></li>
+                <li class="menu-item" data-video="vid-home"><a href="contact.html" class="page-link"><span class="menu-num">07</span> Contato</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section class="internal-hero container-fluid">
+                <div>
+                    <p class="eyebrow-text">Academy</p>
+                    <h1 class="split-text-anim">Executive<br><em>Education</em>.</h1>
+                </div>
+            </section>
+
+            <section class="manifesto-section container-fluid">
+                <div class="text-box mt-large mb-large">
+                    <p>O mercado exige advogados que pensem como CEOs e executivos que compreendam as nuances jurídicas. A grade curricular da LEY ABC Academy foi desenhada exatamente na intersecção dessas duas demandas, utilizando estudos de caso reais liderados por nossos próprios sócios.</p>
+                </div>
+            </section>
+
+            <section class="services-interactive">
+                <div class="container-fluid">
+                    <ul class="service-list">
+                        <li class="service-item" data-cursor="hover-image" data-media="video/vecteezy_business-and-lawyers-discussing-contract-papers-with-brass_21425396.MOV">
+                            <div class="service-title">
+                                <h3>M&A Masterclass</h3>
+                                <p style="color:var(--text-muted); font-size:1rem; font-family:var(--font-body); max-width:500px; margin-top:1rem;">Dominando fusões, aquisições e joint-ventures. Entenda o ciclo de vida completo de uma operação, desde o Term Sheet até o Closing.</p>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                        <li class="service-item" data-cursor="hover-image" data-image="img/luca-bravo-9l_326FISzk-unsplash.jpg">
+                            <div class="service-title">
+                                <h3>Corporate Finance Law</h3>
+                                <p style="color:var(--text-muted); font-size:1rem; font-family:var(--font-body); max-width:500px; margin-top:1rem;">Estruturação de fundos, emissão de debêntures e operações estruturadas em mercados de capitais.</p>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                        <li class="service-item" data-cursor="hover-image" data-media="video/vecteezy_justice-and-law-concept-male-judge-in-a-courtroom-on-wooden_10927071.MOV">
+                            <div class="service-title">
+                                <h3>Estratégia de Contencioso</h3>
+                                <p style="color:var(--text-muted); font-size:1rem; font-family:var(--font-body); max-width:500px; margin-top:1rem;">Gestão de litígios de alta complexidade. Arbitragem comercial e resolução alternativa de disputas.</p>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                        <li class="service-item" data-cursor="hover-image" data-image="img/sasun-bughdaryan-oA1aVtEcWaE-unsplash.jpg">
+                            <div class="service-title">
+                                <h3>Planejamento Sucessório</h3>
+                                <p style="color:var(--text-muted); font-size:1rem; font-family:var(--font-body); max-width:500px; margin-top:1rem;">Proteção patrimonial, family offices e as dinâmicas legais das empresas familiares brasileiras.</p>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <footer class="footer-premium container-fluid">
+                <div class="footer-top">
+                    <div>
+                        <p class="eyebrow-text">Inicie um Diálogo</p>
+                        <a href="contact.html" class="big-mail page-link" data-cursor="hover">contato@leyabc.com</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 LEY ABC.</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Hover Media Reveal -->
+    <div class="hover-media-reveal">
+        <video autoplay loop muted playsinline class="hover-video-element" style="display:none; width:100%; height:100%; object-fit:cover;"></video>
+        <div class="hover-img-element" style="display:none; width:100%; height:100%; background-size:cover; background-position:center;"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

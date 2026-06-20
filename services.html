@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expertise | LEY ABC</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+    <div class="page-transition"></div>
+    <div class="noise"></div>
+    
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <nav class="nav-minimal">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo page-link" data-cursor="hover">L.</a>
+            <div class="menu-toggle" data-cursor="hover">
+                <span class="menu-text">Menu</span>
+                <div class="burger-lines">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Fullscreen Interactive Menu -->
+    <div class="menu-overlay">
+        <div class="menu-media-bg">
+            <video autoplay loop muted playsinline id="menu-video-home" class="menu-video active" src="https://cdn.coverr.co/videos/coverr-dark-abstract-background-2721/1080p.mp4"></video>
+            <video autoplay loop muted playsinline id="menu-video-about" class="menu-video" src="https://cdn.coverr.co/videos/coverr-walking-in-the-financial-district-4190/1080p.mp4"></video>
+            <video autoplay loop muted playsinline id="menu-video-services" class="menu-video" src="https://cdn.coverr.co/videos/coverr-business-people-walking-in-an-office-building-9177/1080p.mp4"></video>
+            <div class="menu-bg-overlay"></div>
+        </div>
+        
+        <div class="menu-content">
+            <ul class="menu-links">
+                <li class="menu-item" data-video="menu-video-home">
+                    <a href="index.html" class="page-link"><span class="menu-num">01</span> Home</a>
+                </li>
+                <li class="menu-item" data-video="menu-video-about">
+                    <a href="about.html" class="page-link"><span class="menu-num">02</span> The Firm</a>
+                </li>
+                <li class="menu-item" data-video="menu-video-services">
+                    <a href="services.html" class="page-link"><span class="menu-num">03</span> Expertise</a>
+                </li>
+            </ul>
+            <div class="menu-footer">
+                <a href="mailto:contato@leyabc.com" data-cursor="hover">contato@leyabc.com</a>
+                <span>São Paulo, BR</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section class="internal-hero">
+                <div class="container-fluid">
+                    <p class="eyebrow-text">Expertise</p>
+                    <h1 class="split-text-anim">Visão<br><em>Global</em>.</h1>
+                </div>
+            </section>
+
+            <!-- Interactive Services List with Video Hover -->
+            <section class="services-interactive">
+                <div class="container-fluid">
+                    <ul class="service-list">
+                        <li class="service-item" data-cursor="hover-image" data-media="https://cdn.coverr.co/videos/coverr-walking-in-the-financial-district-4190/1080p.mp4">
+                            <div class="service-title">
+                                <h3>01. Corporate Law</h3>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                        <li class="service-item" data-cursor="hover-image" data-media="https://cdn.coverr.co/videos/coverr-business-people-walking-in-an-office-building-9177/1080p.mp4">
+                            <div class="service-title">
+                                <h3>02. Mergers & Acquisitions</h3>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                        <li class="service-item" data-cursor="hover-image" data-image="img/nellie-adamyan-I2Ge7bLAhV4-unsplash.jpg">
+                            <div class="service-title">
+                                <h3>03. Strategic Litigation</h3>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                        <li class="service-item" data-cursor="hover-image" data-image="img/sasun-bughdaryan-oA1aVtEcWaE-unsplash.jpg">
+                            <div class="service-title">
+                                <h3>04. Wealth Management</h3>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                        <li class="service-item" data-cursor="hover-image" data-image="img/alvaro-serrano-hjwKMkehBco-unsplash.jpg">
+                            <div class="service-title">
+                                <h3>05. Intellectual Property</h3>
+                            </div>
+                            <div class="service-arrow">↗</div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer-premium">
+                <div class="footer-top">
+                    <div class="contact-info">
+                        <p class="eyebrow-text">Initiate Dialogue</p>
+                        <a href="mailto:contato@leyabc.com" class="big-mail" data-cursor="hover">contato@leyabc.com</a>
+                    </div>
+                </div>
+                <div class="footer-massive-text">
+                    <h1>LEY ABC</h1>
+                </div>
+            </footer>
+            
+        </div>
+    </main>
+
+    <!-- Media Hover Follower (for Services) -->
+    <div class="hover-media-reveal">
+        <video autoplay loop muted playsinline class="hover-video-element" style="display:none; width:100%; height:100%; object-fit:cover;"></video>
+        <div class="hover-img-element" style="display:none; width:100%; height:100%; background-size:cover; background-position:center;"></div>
+    </div>
+
+    <!-- GSAP & Lenis -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    
+    <!-- Main JS -->
+    <script src="main.js"></script>
+</body>
+</html>

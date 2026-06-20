@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parceiros | LEY ABC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+    <div class="page-transition"></div>
+    <div class="noise"></div>
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <nav class="nav-minimal">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo page-link" data-cursor="hover">LEY ABC.</a>
+            <div class="menu-toggle" data-cursor="hover">
+                <span class="menu-text">Menu</span>
+                <div class="burger-lines"><span></span><span></span></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Global -->
+    <div class="menu-overlay">
+        <div class="menu-media-bg">
+            <video autoplay loop muted playsinline id="vid-home" class="menu-video active"><source src="video/vecteezy_justice-and-law-concept-male-judge-in-a-courtroom-on-wooden_10927071.MOV" type="video/mp4"></video>
+            <video autoplay loop muted playsinline id="vid-suit" class="menu-video"><source src="video/vecteezy_the-business-guy-straightens-his-perfect-suit_35168736.mp4" type="video/mp4"></video>
+            <video autoplay loop muted playsinline id="vid-meeting" class="menu-video"><source src="video/vecteezy_business-and-lawyers-discussing-contract-papers-with-brass_21425396.MOV" type="video/mp4"></video>
+            <div class="menu-bg-overlay"></div>
+        </div>
+        <div class="menu-content">
+            <ul class="menu-links">
+                <li class="menu-item" data-video="vid-home"><a href="index.html" class="page-link"><span class="menu-num">01</span> Início</a></li>
+                <li class="menu-item" data-video="vid-meeting"><a href="about.html" class="page-link"><span class="menu-num">02</span> Sobre Nós</a></li>
+                <li class="menu-item" data-video="vid-suit"><a href="courses.html" class="page-link"><span class="menu-num">03</span> Cursos & Academy</a></li>
+                <li class="menu-item" data-video="vid-home"><a href="professors.html" class="page-link"><span class="menu-num">04</span> Corpo Docente</a></li>
+                <li class="menu-item" data-video="vid-meeting"><a href="partners.html" class="page-link"><span class="menu-num">05</span> Parceiros</a></li>
+                <li class="menu-item" data-video="vid-suit"><a href="blog.html" class="page-link"><span class="menu-num">06</span> Publicações</a></li>
+                <li class="menu-item" data-video="vid-home"><a href="contact.html" class="page-link"><span class="menu-num">07</span> Contato</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section class="internal-hero container-fluid">
+                <div>
+                    <p class="eyebrow-text">Global Network</p>
+                    <h1 class="split-text-anim">Alianças<br><em>Estratégicas</em>.</h1>
+                </div>
+            </section>
+
+            <section class="manifesto-section container-fluid">
+                
+                <div class="text-box mt-large mb-large">
+                    <p>O poder de uma firma moderna reside na densidade e na qualidade da sua rede de contatos. Nossa operação se estende muito além das fronteiras brasileiras, através de parcerias institucionais sólidas com as mais tradicionais bancas de advocacia globais e fundos de investimentos internacionais.</p>
+                </div>
+
+                <div class="editorial-grid mt-large">
+                    <div class="ed-text">
+                        <h3>Uma Rede Interconectada</h3>
+                        <p>Nossos escritórios parceiros em Nova Iorque, Londres e Singapura permitem a condução de litígios transnacionais e estruturação de fusões complexas em múltiplos continentes, sem qualquer perda de ritmo.</p>
+                        <p>Além da esfera puramente legal, conectamos nossos clientes corporativos aos maiores ecossistemas financeiros, facilitando a atração de capital estrangeiro e otimizando o planejamento tributário internacional de forma cirúrgica.</p>
+                    </div>
+                    <div class="ed-media img-reveal">
+                        <img src="img/alvaro-serrano-hjwKMkehBco-unsplash.jpg" alt="Partner Office">
+                    </div>
+                </div>
+
+                <div class="editorial-grid reverse mt-large">
+                    <div class="ed-text">
+                        <h3>O Valor do Acesso</h3>
+                        <p>Para a <em>LEY ABC Academy</em>, nossos parceiros desempenham um papel educacional crucial. Executivos de grandes instituições frequentemente ingressam nas nossas salas como professores convidados, oferecendo uma ponte direta entre a teoria acadêmica e as decisões corporativas que movimentam bilhões nos mercados mundiais.</p>
+                    </div>
+                    <div class="ed-media img-reveal" style="aspect-ratio: 1/1;">
+                        <img src="img/sasun-bughdaryan-oA1aVtEcWaE-unsplash.jpg" alt="Networking Corporativo">
+                    </div>
+                </div>
+
+            </section>
+
+            <footer class="footer-premium container-fluid">
+                <div class="footer-top">
+                    <div>
+                        <p class="eyebrow-text">Inicie um Diálogo</p>
+                        <a href="contact.html" class="big-mail page-link" data-cursor="hover">contato@leyabc.com</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 LEY ABC.</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
